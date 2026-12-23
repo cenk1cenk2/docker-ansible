@@ -9,7 +9,7 @@ variables:
   CONTAINER_IMAGE_BUILD_ARGS: |
     PYTHON_VERSION: 3.12-slim
     ANSIBLE_VERSION: 11.3.0
-  README_DESCRIPTION: |
+  README_SHORT_DESCRIPTION: |
     Run Ansible in Docker.
 
 include:
